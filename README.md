@@ -1,40 +1,26 @@
-### Hi there 👋
+# 曹晶 / Lumiaqian
 
-<!--
-**Lumiaqian/Lumiaqian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Building reliable backend systems and practical AI developer tools.
 
-Here are some ideas to get you started:
+## `./about`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-<table>
-<tr>
-    <td>
-      <a href="https://github.com/anuraghazra/github-readme-stats">
-        <img align="center" src="https://github-readme-stats.vercel.app/api?username=Lumiaqian&show_icons=true&bg_color=30,e96443,904e95&title_color=fff&text_color=fff&hide_border=true" alt="Lumiaqian's github stats" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/anuraghazra/github-readme-stats">
-        <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=Lumiaqian&layout=compact&hide_border=true&langs_count=10&bg_color=30,e96443,904e95&title_color=fff&text_color=fff&hide_border=true" />
-      </a>
-    </td>
-</tr>
-<tr>
-    <td colspan="2">
-      <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
-        <img align="center" src="https://github-readme-activity-graph.vercel.app/graph?username=Lumiaqian&bg_color=fffff0&color=708090&line=24292e&point=24292e&area=true&hide_border=true" alt="Lumiaqian's github activity graph" />
-      </a>
-    </td>
-</tr>
-</table>
+Go 后端工程师，现居苏州。关注 AI Coding Agent、MCP 与规范驱动开发，喜欢把复杂流程做成简单、可靠、真正能用的产品。
 
+## `./projects`
 
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [**LumiaTool**](https://github.com/Lumiaqian/LumiaTool) | 跨平台开发工具箱 | React · Tauri |
+| [**openspec-mcp**](https://github.com/Lumiaqian/openspec-mcp) | OpenSpec 看板与审批工作流 MCP Server | TypeScript · MCP |
+| [**firecloud**](https://github.com/Lumiaqian/firecloud) | 纯静态霞光指数预报 PWA | JavaScript · PWA |
+| [**go-sdk-core**](https://github.com/Lumiaqian/go-sdk-core) | 可复用的 Go SDK 基础能力 | Go |
 
+## `./stack`
+
+`Go` · `TypeScript` · `React` · `Rust` · `Tauri` · `MCP`
+
+## `./status`
+
+Currently building developer tools for AI-assisted workflows.
+
+> Build useful things. Keep them simple.
