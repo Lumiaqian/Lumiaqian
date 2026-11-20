@@ -9,7 +9,7 @@
 [![Followers](https://img.shields.io/github/followers/Lumiaqian?style=flat-square&logo=github&label=Followers&color=0A84FF&labelColor=1E293B)](https://github.com/Lumiaqian?tab=followers)
 [![Stars](https://img.shields.io/github/stars/Lumiaqian?affiliations=OWNER&style=flat-square&logo=github&label=Stars&color=00ADD8&labelColor=1E293B)](https://github.com/Lumiaqian?tab=repositories)
 [![Focus](https://img.shields.io/badge/Focus-Go%20%C2%B7%20macOS%20%C2%B7%20MCP-10B981?style=flat-square&labelColor=1E293B)](#-代表项目)
-![Location](https://img.shields.io/badge/Location-%E8%8B%8F%E5%B7%9E-6366F1?style=flat-square&labelColor=1E293B)
+![Location](https://img.shields.io/badge/Location-%E5%8E%A6%E9%97%A8-6366F1?style=flat-square&labelColor=1E293B)
 
 [代表项目](#-代表项目) · [工具链与小作品](#-工具链与小作品) · [技术栈](#-技术栈) · [开源与聚焦](#-开源与聚焦)
 
@@ -17,7 +17,7 @@
 
 ---
 
-Go 后端工程师，现居苏州；白天负责可靠、可维护的后端系统，业余长期打磨本地优先的 macOS 原生效率工具与 AI Coding Agent / MCP 开发者工作流，喜欢把复杂流程收敛成简单、可靠、真正能每天用起来的产品。
+Go 后端工程师，现居厦门；白天负责可靠、可维护的后端系统，业余长期打磨本地优先的 macOS 原生效率工具与 AI Coding Agent / MCP 开发者工作流，喜欢把复杂流程收敛成简单、可靠、真正能每天用起来的产品。
 
 ## 🚀 代表项目
 
