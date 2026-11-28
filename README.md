@@ -26,8 +26,8 @@ Go 后端工程师，现居厦门；白天负责可靠、可维护的后端系�
     <td width="50%" valign="top">
       <p><a href="https://github.com/Lumiaqian/snipgo"><strong>SnipGo</strong></a> <a href="https://github.com/Lumiaqian/snipgo"><img src="https://img.shields.io/github/stars/Lumiaqian/snipgo?style=flat-square&color=0A84FF&label=Stars" alt="SnipGo Stars" /></a> <a href="https://github.com/Lumiaqian/snipgo/releases"><img src="https://img.shields.io/github/v/release/Lumiaqian/snipgo?style=flat-square&label=Release&color=0A84FF" alt="SnipGo Release" /></a></p>
       <p><a href="https://github.com/Lumiaqian/snipgo"><img src="https://raw.githubusercontent.com/Lumiaqian/snipgo/main/docs/images/template-studio.png" width="100%" alt="SnipGo 套模板工作台预览" /></a></p>
-      <p>面向 macOS 14+ 的极速、全本地离线截图与悬浮贴图工具。纯 Go（<code>CGO_ENABLED=0</code> + <code>MyGo</code>）原生调用 ScreenCaptureKit / Vision / AppKit，支持 10 种矢量标注、套模板工作台（10 套样式）、开发者取色卡、离线 AI 抠图与表格识图、滚动长截图及拉帘对比贴图。</p>
-      <p><code>Go</code> · <code>MyGo</code> · <code>macOS Native</code> · <code>Liquid Glass</code></p>
+      <p>面向 macOS 14+ 的极速、全本地离线截图、选区录屏与悬浮贴图工具。主程序纯 Go（<code>CGO_ENABLED=0</code> + <code>MyGo</code>）搭配内置 Swift 录屏助手，支持 10 种矢量标注、套模板工作台、选区录屏与零 FFmpeg GIF、离线 AI 抠图与表格识图、滚动长截图、拉帘对比贴图，以及统一 <code>--json</code> CLI 与 Agent Skill。</p>
+      <p><code>Go</code> · <code>MyGo</code> · <code>macOS Native</code> · <code>Liquid Glass</code> · <code>Agent CLI</code></p>
     </td>
     <td width="50%" valign="top">
       <p><a href="https://github.com/Lumiaqian/loopwall"><strong>Loopwall</strong></a> <a href="https://github.com/Lumiaqian/loopwall/releases"><img src="https://img.shields.io/github/v/release/Lumiaqian/loopwall?style=flat-square&label=Release&color=0A84FF" alt="Loopwall Release" /></a></p>
@@ -67,7 +67,7 @@ Go 后端工程师，现居厦门；白天负责可靠、可维护的后端系�
 | 项目 | 说明 |
 | --- | --- |
 | [**gemini-web-cli**](https://github.com/Lumiaqian/gemini-web-cli) [![npm](https://img.shields.io/npm/v/@lumiaqian/gemini-web-cli?style=flat-square&label=npm&color=CB3837)](https://www.npmjs.com/package/@lumiaqian/gemini-web-cli) | 基于 CDP 驱动 Gemini 网页的自动化 CLI，面向脚本与 CI，提供稳定的 `--json` 机器模式输出 |
-| **Agent Skills 套件** | [`mygo-ui`](https://github.com/Lumiaqian/mygo-ui-sdk/tree/main/skills/mygo-ui) · [`gemini-web-cli-skill`](https://github.com/Lumiaqian/gemini-web-cli-skill) · [`weather-card-skill`](https://github.com/Lumiaqian/weather-card-skill) · [`video-wallpaper-research`](https://github.com/Lumiaqian/video-wallpaper-research) — 支持 `npx skills add` 一键安装的通用 Agent 工作流技能 |
+| **Agent Skills 套件** | [`snipgo`](https://github.com/Lumiaqian/snipgo/tree/main/skills/snipgo) · [`mygo-ui`](https://github.com/Lumiaqian/mygo-ui-sdk/tree/main/skills/mygo-ui) · [`gemini-web-cli-skill`](https://github.com/Lumiaqian/gemini-web-cli-skill) · [`weather-card-skill`](https://github.com/Lumiaqian/weather-card-skill) · [`video-wallpaper-research`](https://github.com/Lumiaqian/video-wallpaper-research) — 支持 `npx skills add` 一键安装的通用 Agent 工作流技能 |
 | [**go-sdk-core**](https://github.com/Lumiaqian/go-sdk-core)（`Apache-2.0`） | 可复用的 Go 第三方服务 SDK 基础库，沉淀 `cache`、`log`、`rest`（中间件 HTTP 客户端）与 `token` 管理接口 |
 | [**Bobing 中秋博饼**](https://github.com/Lumiaqian/bobing)（[在线游玩](https://lumiaqian.github.io/bobing/)） | 遵循闽南传统会饼规则的零依赖纯前端小游戏，支持多人聚会模式，GitHub Pages 即开即玩 |
 
