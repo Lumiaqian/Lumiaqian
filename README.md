@@ -1,93 +1,73 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
-  <img src="assets/hero-light.svg" width="100%" alt="曹晶 / Lumiaqian" />
-</picture>
+<img src="assets/midnight-desk.png" width="100%" alt="Lumiaqian 的深夜工位：月光下的城市、写着代码的屏幕、咖啡和黑猫" />
 
-[![Followers](https://img.shields.io/github/followers/Lumiaqian?style=flat-square&logo=github&label=Followers&color=0A84FF&labelColor=1E293B)](https://github.com/Lumiaqian?tab=followers)
-[![Stars](https://img.shields.io/github/stars/Lumiaqian?affiliations=OWNER&style=flat-square&logo=github&label=Stars&color=00ADD8&labelColor=1E293B)](https://github.com/Lumiaqian?tab=repositories)
-[![Focus](https://img.shields.io/badge/Focus-Go%20%C2%B7%20MyGo%20%C2%B7%20MCP-10B981?style=flat-square&labelColor=1E293B)](#-代表项目)
-![Location](https://img.shields.io/badge/Location-%E5%8E%A6%E9%97%A8-6366F1?style=flat-square&labelColor=1E293B)
+# 曹晶 · Lumiaqian
 
-[代表项目](#-代表项目) · [工具链与小作品](#-工具链与小作品) · [技术栈](#-技术栈) · [开源与聚焦](#-开源与聚焦)
+**住在厦门，白天写 Go 后端，晚上做自己每天会用的 Mac 工具。**
+
+[![Followers](https://img.shields.io/github/followers/Lumiaqian?style=flat-square&label=Followers&color=74FFE8&labelColor=292558)](https://github.com/Lumiaqian?tab=followers)
+[![Stars](https://img.shields.io/github/stars/Lumiaqian?affiliations=OWNER&style=flat-square&label=Stars&color=B998FF&labelColor=292558)](https://github.com/Lumiaqian?tab=repositories)
+![Location](https://img.shields.io/badge/Home-Xiamen-FFB499?style=flat-square&labelColor=292558)
+
+[代表项目](#-代表项目) · [小工具](#-小工具) · [技术栈](#-技术栈) · [开源贡献](#-开源贡献)
 
 </div>
 
 ---
 
-Go 后端工程师，现居厦门；白天负责可靠、可维护的后端系统，业余长期打磨本地优先的 macOS 原生效率工具（`MyGo` / `Swift`）与 `AI Coding Agent` / `MCP` 开发者工作流，喜欢把复杂流程收敛成简单、可靠、真正能每天用起来的产品。
+我喜欢把常用的操作留在本机。比如截一张图、识别表格、给不同的屏幕换上喜欢的视频壁纸。做 SnipGo 和 Loopwall 时，我把两边共用的界面控件和交互测试整理成了 mygo-ui-sdk。
 
-## 🚀 代表项目
+## 🌙 代表项目
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <p><a href="https://github.com/Lumiaqian/snipgo"><strong>SnipGo</strong></a> <a href="https://github.com/Lumiaqian/snipgo"><img src="https://img.shields.io/github/stars/Lumiaqian/snipgo?style=flat-square&color=0A84FF&label=Stars" alt="SnipGo Stars" /></a> <a href="https://github.com/Lumiaqian/snipgo/releases"><img src="https://img.shields.io/github/v/release/Lumiaqian/snipgo?style=flat-square&label=Release&color=0A84FF" alt="SnipGo Release" /></a></p>
-      <p><a href="https://github.com/Lumiaqian/snipgo"><img src="https://raw.githubusercontent.com/Lumiaqian/snipgo/main/docs/images/template-studio.png" width="100%" alt="SnipGo 套模板工作台预览" /></a></p>
-      <p>面向 macOS 14+ 的极速、全本地离线截图、选区录屏与悬浮贴图工具。主程序纯 Go（<code>CGO_ENABLED=0</code> + <code>MyGo</code>）搭配内置 Swift 录屏助手，支持 10 种矢量标注、套模板工作台、选区录屏与零 FFmpeg GIF、离线 AI 抠图与表格识图、滚动长截图、拉帘对比贴图，以及统一 <code>--json</code> CLI 与 Agent Skill。</p>
-      <p><code>Go</code> · <code>MyGo</code> · <code>macOS Native</code> · <code>Liquid Glass</code> · <code>Agent CLI</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <p><a href="https://github.com/Lumiaqian/loopwall"><strong>Loopwall</strong></a> <a href="https://github.com/Lumiaqian/loopwall/releases"><img src="https://img.shields.io/github/v/release/Lumiaqian/loopwall?style=flat-square&label=Release&color=0A84FF" alt="Loopwall Release" /></a></p>
-      <p><a href="https://github.com/Lumiaqian/loopwall"><img src="https://raw.githubusercontent.com/Lumiaqian/loopwall/main/docs/images/playlist.png" width="100%" alt="Loopwall 播放与显示器界面预览" /></a></p>
-      <p>专为 Apple Silicon Mac（macOS 26+）打造的本地视频动态壁纸与多屏独立轮播应用。采用 <code>MyGo</code> 原生管理端 + <code>Swift 6</code> 墙纸扩展与 Liquid Glass 界面，支持多轮播主题、单屏固定、APFS 克隆导入、省电模式与局域网短码双向互传。</p>
-      <p><code>Go</code> · <code>Swift 6</code> · <code>MyGo</code> · <code>Liquid Glass</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><a href="https://github.com/Lumiaqian/mygo-ui-sdk"><strong>mygo-ui-sdk</strong></a> <a href="https://github.com/Lumiaqian/mygo-ui-sdk/releases"><img src="https://img.shields.io/github/v/release/Lumiaqian/mygo-ui-sdk?style=flat-square&label=Release&color=00ADD8" alt="mygo-ui-sdk Release" /></a></p>
-      <p>面向 <code>egoist/mygo</code> Native GPU UI 的可组合交互行为原语（<code>behaviors</code>）、无障碍/Agent 可达性测试套件（<code>uitest</code>）与 <code>mygo-ui</code> Agent Skill。零额外运行时依赖，已在 SnipGo 与 Loopwall 中落地。</p>
-      <p><code>Go</code> · <code>MyGo</code> · <code>Accessibility</code> · <code>Agent Skill</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <p><a href="https://github.com/Lumiaqian/openspec-mcp"><strong>openspec-mcp</strong></a> <a href="https://github.com/Lumiaqian/openspec-mcp"><img src="https://img.shields.io/github/stars/Lumiaqian/openspec-mcp?style=flat-square&color=10B981&label=Stars" alt="openspec-mcp Stars" /></a> <a href="https://github.com/Lumiaqian/openspec-mcp/releases"><img src="https://img.shields.io/github/v/release/Lumiaqian/openspec-mcp?style=flat-square&label=Release&color=10B981" alt="openspec-mcp Release" /></a></p>
-      <p>面向规范驱动开发（Spec-Driven Development）的 OpenSpec MCP Server，内置可视化看板与审批工作流，可无缝接入 Claude Code 等 AI Coding Agent。</p>
-      <p><code>TypeScript</code> · <code>MCP</code> · <code>OpenSpec</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><a href="https://github.com/Lumiaqian/LumiaTool"><strong>LumiaTool</strong></a> <a href="https://github.com/Lumiaqian/LumiaTool/releases"><img src="https://img.shields.io/github/v/release/Lumiaqian/LumiaTool?style=flat-square&label=Release&color=24C8D8" alt="LumiaTool Release" /></a></p>
-      <p>基于 React 与 Tauri 的跨平台离线桌面开发工具箱，覆盖编码转换、国密/常规加解密、数据格式化、文本对比、开发调试与常用生成器。</p>
-      <p><code>TypeScript</code> · <code>React</code> · <code>Rust</code> · <code>Tauri</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <p><a href="https://github.com/Lumiaqian/firecloud"><strong>FireCloud 霞光预报</strong></a> · <a href="https://lumiaqian.github.io/firecloud/">在线使用 ↗</a></p>
-      <p>零第三方运行时依赖的纯静态自然霞光指数预报 PWA。结合高空云层、太阳光路与空气质量估算朝霞/晚霞观赏条件，采用「天空画笺」手绘视觉。</p>
-      <p><code>Vanilla JS</code> · <code>PWA</code> · <code>Open-Meteo</code></p>
-    </td>
-  </tr>
-</table>
+`~/projects $ ls`
 
-## 🧩 工具链与小作品
+`›` **[SnipGo](https://github.com/Lumiaqian/snipgo)** · [下载](https://github.com/Lumiaqian/snipgo/releases)<br>
+在 Mac 上截长图、录选区、做标注，离线识别文字和表格。也能从命令行调用。
 
-| 项目 | 说明 |
-| --- | --- |
-| [**gemini-web-cli**](https://github.com/Lumiaqian/gemini-web-cli) [![npm](https://img.shields.io/npm/v/@lumiaqian/gemini-web-cli?style=flat-square&label=npm&color=CB3837)](https://www.npmjs.com/package/@lumiaqian/gemini-web-cli) | 基于 CDP 驱动 Gemini 网页的自动化 CLI，面向脚本与 CI，提供稳定的 `--json` 机器模式输出 |
-| **Agent Skills 套件** | [`snipgo`](https://github.com/Lumiaqian/snipgo/tree/main/skills/snipgo) · [`mygo-ui`](https://github.com/Lumiaqian/mygo-ui-sdk/tree/main/skills/mygo-ui) · [`gemini-web-cli-skill`](https://github.com/Lumiaqian/gemini-web-cli-skill) · [`weather-card-skill`](https://github.com/Lumiaqian/weather-card-skill) · [`video-wallpaper-research`](https://github.com/Lumiaqian/video-wallpaper-research) — 支持 `npx skills add` 一键安装的通用 Agent 工作流技能 |
-| [**go-sdk-core**](https://github.com/Lumiaqian/go-sdk-core)（`Apache-2.0`） | 可复用的 Go 第三方服务 SDK 基础库，沉淀 `cache`、`log`、`rest`（中间件 HTTP 客户端）与 `token` 管理接口 |
-| [**Bobing 中秋博饼**](https://github.com/Lumiaqian/bobing)（[在线游玩](https://lumiaqian.github.io/bobing/)） | 遵循闽南传统会饼规则的零依赖纯前端小游戏，支持多人聚会模式，GitHub Pages 即开即玩 |
+`›` **[Loopwall](https://github.com/Lumiaqian/loopwall)** · [下载](https://github.com/Lumiaqian/loopwall/releases)<br>
+把本地视频设成 Mac 动态壁纸，给每块屏幕安排独立的播放列表。
+
+`›` **[mygo-ui-sdk](https://github.com/Lumiaqian/mygo-ui-sdk)** · [版本](https://github.com/Lumiaqian/mygo-ui-sdk/releases)<br>
+用 Go 构建 MyGo 原生界面，复用 Tahoe 控件，测试键盘焦点、读屏标签和窄窗布局。
+
+`›` **[openspec-mcp](https://github.com/Lumiaqian/openspec-mcp)** · [版本](https://github.com/Lumiaqian/openspec-mcp/releases)<br>
+让编程助手通过 MCP 读取 OpenSpec 规格，在看板上跟踪变更、审批提案。
+
+`›` **[LumiaTool](https://github.com/Lumiaqian/LumiaTool)** · [下载](https://github.com/Lumiaqian/LumiaTool/releases)<br>
+跨平台离线工具箱，用来比对文本、格式化数据、转换编码和加解密。
+
+`›` **[FireCloud · 霞光预报](https://github.com/Lumiaqian/firecloud)** · [看看今天的天空](https://lumiaqian.github.io/firecloud/)<br>
+出门等晚霞前，先用高空云层、太阳光路和空气质量估算观赏条件。
+
+<details>
+<summary>查看 SnipGo 和 Loopwall 的界面</summary>
+
+[![SnipGo 模板工作台](https://raw.githubusercontent.com/Lumiaqian/snipgo/main/docs/images/template-studio.png)](https://github.com/Lumiaqian/snipgo)
+
+[![Loopwall 播放列表](https://raw.githubusercontent.com/Lumiaqian/loopwall/main/docs/images/playlist.png)](https://github.com/Lumiaqian/loopwall)
+
+</details>
+
+## 🧰 小工具
+
+- [gemini-web-cli](https://github.com/Lumiaqian/gemini-web-cli) · 用命令行操作 Gemini 网页，支持脚本和 CI 所需的 JSON 输出。[npm](https://www.npmjs.com/package/@lumiaqian/gemini-web-cli)
+- [go-sdk-core](https://github.com/Lumiaqian/go-sdk-core) · 为 Go SDK 提供 HTTP 客户端、缓存、日志和令牌管理。
+- [Bobing · 中秋博饼](https://github.com/Lumiaqian/bobing) · 把闽南中秋聚会的博饼游戏搬到浏览器里。[在线掷骰子](https://lumiaqian.github.io/bobing/)
+
+**Agent Skills**<br>
+[SnipGo](https://github.com/Lumiaqian/snipgo/tree/main/skills/snipgo) · [MyGo UI](https://github.com/Lumiaqian/mygo-ui-sdk/tree/main/skills/mygo-ui) · [Gemini CLI](https://github.com/Lumiaqian/gemini-web-cli-skill) · [天气卡片](https://github.com/Lumiaqian/weather-card-skill) · [视频壁纸研究](https://github.com/Lumiaqian/video-wallpaper-research)
 
 ## 🛠 技术栈
 
-| 领域 | 常用栈 |
-| --- | --- |
-| 语言与后端 | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-1F2937?style=flat-square&logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| 桌面与前端 | ![macOS Native](https://img.shields.io/badge/macOS_Native-0A84FF?style=flat-square&logo=apple&logoColor=white) ![MyGo](https://img.shields.io/badge/MyGo-0284C7?style=flat-square&logo=go&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white) |
-| AI 与工程化 | ![MCP](https://img.shields.io/badge/MCP-10B981?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![AI Coding Agent](https://img.shields.io/badge/AI_Coding_Agent-0F766E?style=flat-square) ![Agent Skills](https://img.shields.io/badge/Agent_Skills-4F46E5?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+- **语言**　`Go` `Swift` `TypeScript` `Rust` `Python`
+- **桌面与 Web**　`macOS` `MyGo` `Tauri` `React` `PWA`
+- **开发工具**　`MCP` `Agent Skills` `GitHub Actions`
 
-## 🤝 开源与聚焦
+## 🤝 开源贡献
 
-- **开源贡献**：持续向 [**silenceper/wechat**](https://github.com/silenceper/wechat)（Go 微信生态 SDK）贡献功能 PR，涵盖小程序同城配送、企业微信会话与素材管理等接口。
-- **当前聚焦**：持续打磨基于 `MyGo` / `Swift` 的原生 macOS 轻量效率工具与无障碍 UI 基础设施（`SnipGo`、`Loopwall`、`mygo-ui-sdk`），并探索 `AI Coding Agent`、`MCP` 与 `Agent Skills` 在日常研发流程中的工程化落地。
+我也参与 [silenceper/wechat](https://github.com/silenceper/wechat) 的开发，为这个 Go 微信 SDK 补充了小程序同城配送、企业微信会话和素材管理等接口。
 
 ---
 
-<div align="center">
-
-*Build useful things. Keep them simple.*
-
-</div>
+<p align="center"><samp>Build useful things. Keep them simple.</samp></p>
